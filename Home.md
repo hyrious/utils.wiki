@@ -1,1 +1,1 @@
-Utils are grouped by filename, see the menu.
+Utils are grouped by filename, see the <q>Pages</q> menu.
