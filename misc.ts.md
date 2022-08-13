@@ -1,7 +1,10 @@
 Miscellaneous trivial utils that cannot be classified easily.
 
 ```ts
-import {_, noop, run, runAll, times, wait, notEqual, safeNotEqual, spread, isFunction} from "@hyrious/utils"
+import {
+  _, noop, run, runAll, times, wait,
+  notEqual, safeNotEqual, spread, isFunction
+} from "@hyrious/utils"
 
 _ === undefined // true
 let a: _ // a is undefined
