@@ -12,7 +12,7 @@ dispose()
 
 To use it in React 18:
 
-```ts
+```tsx
 import { update } from "@hyrious/utils"
 import { useSyncExternalStore } from "react"
 
