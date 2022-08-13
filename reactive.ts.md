@@ -47,6 +47,7 @@ import { connect, pipe, map, scan, filter } from "@hyrious/utils"
 const foo$ = writable(0);
 const foo2$ = writable(0);
 const dispose = connect(foo$, foo2$) // will make foo2$.value === foo$.value
-const bar$ = pipe(foo$, [f => x => f(x + 2), f => x => f(x * 2)]);
+const add2 = map(x => x + 2) // add2 = f => x => f(x + 2)
+const bar$ = pipe(foo$, [add2, f => x => f(x * 2)]);
 bar$.value // 4 = (0 + 2) * 2
 ```
